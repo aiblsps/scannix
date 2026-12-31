@@ -1,0 +1,6 @@
+{
+  "name": "Scannix",
+  "description": "Offline-first professional document scanner, smart size-target image compressor, multi-page PDF toolkit, ID card studio, and local OCR utility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
